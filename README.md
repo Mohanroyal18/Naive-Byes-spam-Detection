@@ -1,4 +1,3 @@
-# SMS-Spam-Detection-Naive-Bayes
 # SMS Spam Detection using Naive Bayes
 
 An end-to-end Natural Language Processing (NLP) and Machine Learning project to classify SMS messages as either "Spam" or "Ham" (legitimate). This project demonstrates text preprocessing, feature extraction, and model evaluation using various classification algorithms.
